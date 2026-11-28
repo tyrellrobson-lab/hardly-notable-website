@@ -368,3 +368,11 @@ h1,h2,h3,h4{letter-spacing:-.035em;line-height:1.05;font-weight:620;text-wrap:ba
 .nw{white-space:nowrap}
 .case-phone:has(.noimg){display:none}
 .case-media:not(:has(.case-phone)){padding-right:36px}
+/* mobile polish */
+.tag{white-space:nowrap}
+.plan-head{flex-wrap:wrap}
+@media (max-width:1020px){.scribble-dark{position:static;display:block;margin:18px 0 0 10px}}
+@media (max-width:560px){
+  .browser-bar span{padding:3px 12px;font-size:10px;transform:none;max-width:100%}
+  .case-media .browser-bar{padding:8px 10px}
+}
